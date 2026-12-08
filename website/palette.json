@@ -1,0 +1,136 @@
+{
+ "pairs": [
+  {
+   "name": "light ink on paper",
+   "fg": "#23271F",
+   "bg": "#F7F5F0",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on paper",
+   "fg": "#545A50",
+   "bg": "#F7F5F0",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on paper",
+   "fg": "#27482E",
+   "bg": "#F7F5F0",
+   "kind": "text"
+  },
+  {
+   "name": "light ochre on paper",
+   "fg": "#8A5A12",
+   "bg": "#F7F5F0",
+   "kind": "text"
+  },
+  {
+   "name": "light line on paper",
+   "fg": "#858A7B",
+   "bg": "#F7F5F0",
+   "kind": "ui"
+  },
+  {
+   "name": "light ink on raised",
+   "fg": "#23271F",
+   "bg": "#FFFFFF",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on raised",
+   "fg": "#545A50",
+   "bg": "#FFFFFF",
+   "kind": "text"
+  },
+  {
+   "name": "light accent on raised",
+   "fg": "#27482E",
+   "bg": "#FFFFFF",
+   "kind": "text"
+  },
+  {
+   "name": "light ochre on raised",
+   "fg": "#8A5A12",
+   "bg": "#FFFFFF",
+   "kind": "text"
+  },
+  {
+   "name": "light line on raised",
+   "fg": "#858A7B",
+   "bg": "#FFFFFF",
+   "kind": "ui"
+  },
+  {
+   "name": "light paper on accent (selected chip)",
+   "fg": "#F7F5F0",
+   "bg": "#27482E",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on paper",
+   "fg": "#E9ECE4",
+   "bg": "#161A16",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on paper",
+   "fg": "#B4BAAE",
+   "bg": "#161A16",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on paper",
+   "fg": "#9CCBA6",
+   "bg": "#161A16",
+   "kind": "text"
+  },
+  {
+   "name": "dark ochre on paper",
+   "fg": "#E0B36A",
+   "bg": "#161A16",
+   "kind": "text"
+  },
+  {
+   "name": "dark line on paper",
+   "fg": "#6B7468",
+   "bg": "#161A16",
+   "kind": "ui"
+  },
+  {
+   "name": "dark ink on raised",
+   "fg": "#E9ECE4",
+   "bg": "#1E231E",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on raised",
+   "fg": "#B4BAAE",
+   "bg": "#1E231E",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on raised",
+   "fg": "#9CCBA6",
+   "bg": "#1E231E",
+   "kind": "text"
+  },
+  {
+   "name": "dark ochre on raised",
+   "fg": "#E0B36A",
+   "bg": "#1E231E",
+   "kind": "text"
+  },
+  {
+   "name": "dark line on raised",
+   "fg": "#6B7468",
+   "bg": "#1E231E",
+   "kind": "ui"
+  },
+  {
+   "name": "dark paper on accent (selected chip)",
+   "fg": "#161A16",
+   "bg": "#9CCBA6",
+   "kind": "text"
+  }
+ ]
+}

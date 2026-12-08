@@ -1,0 +1,2017 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Over 8 of 8 evaluation replicates, training contamination at beta 0.3 lowered the fitted context Poisson detector's omission AUROC by a mean of 0.0096, 95% CI (0.0116, 0.0076) lower.",
+   "display_values": [
+    "8",
+    "0.3",
+    "0.0096",
+    "95",
+    "0.0116",
+    "0.0076"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The CI half-width is 0.00198, just under the sealed precision floor of 0.002, and the sealed verdict rule gives supported.",
+   "display_values": [
+    "0.00198",
+    "0.002"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Clean-trained mean AUROC over 8 replicates, commission / omission: fitted model .706 / .782, LEN .600 / .654, RND .502 / .501.",
+   "display_values": [
+    "8",
+    ".706",
+    ".782",
+    ".600",
+    ".654",
+    ".502",
+    ".501"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Table 1 reports CPPOD .711 / .778, LEN .601 / .650 and RND .500 / .503 on the Poisson rows.",
+   "display_values": [
+    "1",
+    ".711",
+    ".778",
+    ".601",
+    ".650",
+    ".500",
+    ".503"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "At beta 0.1 the omission AUROC change was -0.0023, 95% CI (-0.0031, -0.0016), n = 8.",
+   "display_values": [
+    "0.1",
+    "-0.0023",
+    "95",
+    "-0.0031",
+    "-0.0016",
+    "8"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Fitted-model commission AUROC change was exactly 0 at both betas in 8 of 8 replicates, and the fitted state rates kept their order in every replicate.",
+   "display_values": [
+    "0",
+    "8"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "LEN commission AUROC rose by 0.0024 (beta 0.1) and 0.0099 (beta 0.3); LEN omission change was exactly 0.",
+   "display_values": [
+    "0.0024",
+    "0.1",
+    "0.0099",
+    "0.3",
+    "0"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator passed 18 of 18 checks on the raw outputs and rejected 6 of 6 planted corruptions.",
+   "display_values": [
+    "18",
+    "6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun matched 144 of 144 AUROC values bitwise, with 0 differences at the 1e-9 tolerance.",
+   "display_values": [
+    "144",
+    "0",
+    "1e-9"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "The first run exited with code 1 after 2.2 seconds because the runner wrote progress before creating its output directory; AMENDMENT-1.md records the fix.",
+   "display_values": [
+    "1",
+    "2.2"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The detector tested is the fitted 2-state context Poisson model, not CPPOD or PPOD; CPPOD and PPOD under contamination are unrun.",
+   "display_values": [
+    "2"
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "seed": 1,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5115595893212594,
+   "rates": [
+    0.15581132063543646,
+    1.0602644525408276
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.511033496238221,
+   "rates": [
+    0.15581132063543646,
+    1.0602644525408276
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6058595035109967,
+   "rates": [
+    0.15581132063543646,
+    1.0602644525408276
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6654148190361429,
+   "rates": [
+    0.15581132063543646,
+    1.0602644525408276
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.707612658917385,
+   "rates": [
+    0.15581132063543646,
+    1.0602644525408276
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.8007122211924741,
+   "rates": [
+    0.15581132063543646,
+    1.0602644525408276
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5115595893212594,
+   "rates": [
+    0.2044207033627821,
+    1.1132979332725506
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.511033496238221,
+   "rates": [
+    0.2044207033627821,
+    1.1132979332725506
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6080865190027265,
+   "rates": [
+    0.2044207033627821,
+    1.1132979332725506
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6654148190361429,
+   "rates": [
+    0.2044207033627821,
+    1.1132979332725506
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.707612658917385,
+   "rates": [
+    0.2044207033627821,
+    1.1132979332725506
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7986074734136281,
+   "rates": [
+    0.2044207033627821,
+    1.1132979332725506
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5115595893212594,
+   "rates": [
+    0.29852077851048325,
+    1.2161081845054273
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.511033496238221,
+   "rates": [
+    0.29852077851048325,
+    1.2161081845054273
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6146211803938681,
+   "rates": [
+    0.29852077851048325,
+    1.2161081845054273
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6654148190361429,
+   "rates": [
+    0.29852077851048325,
+    1.2161081845054273
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 1,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.707612658917385,
+   "rates": [
+    0.29852077851048325,
+    1.2161081845054273
+   ],
+   "n_points": 11337,
+   "n_outliers": 990
+  },
+  {
+   "seed": 1,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7925813676975023,
+   "rates": [
+    0.29852077851048325,
+    1.2161081845054273
+   ],
+   "n_points": 14142,
+   "n_outliers": 948
+  },
+  {
+   "seed": 2,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5007722279027094,
+   "rates": [
+    0.15080136161149202,
+    1.0519987385222076
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5003659025420227,
+   "rates": [
+    0.15080136161149202,
+    1.0519987385222076
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6128958138188859,
+   "rates": [
+    0.15080136161149202,
+    1.0519987385222076
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6516004188943136,
+   "rates": [
+    0.15080136161149202,
+    1.0519987385222076
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7211689844974989,
+   "rates": [
+    0.15080136161149202,
+    1.0519987385222076
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7790090758481174,
+   "rates": [
+    0.15080136161149202,
+    1.0519987385222076
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5007722279027094,
+   "rates": [
+    0.20145102673187498,
+    1.1044119581070957
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5003659025420227,
+   "rates": [
+    0.20145102673187498,
+    1.1044119581070957
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6154104564571986,
+   "rates": [
+    0.20145102673187498,
+    1.1044119581070957
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6516004188943136,
+   "rates": [
+    0.20145102673187498,
+    1.1044119581070957
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7211689844974989,
+   "rates": [
+    0.20145102673187498,
+    1.1044119581070957
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7757078950560743,
+   "rates": [
+    0.20145102673187498,
+    1.1044119581070957
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5007722279027094,
+   "rates": [
+    0.31206203403093447,
+    1.2213987142709148
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5003659025420227,
+   "rates": [
+    0.31206203403093447,
+    1.2213987142709148
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6232122071712434,
+   "rates": [
+    0.31206203403093447,
+    1.2213987142709148
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6516004188943136,
+   "rates": [
+    0.31206203403093447,
+    1.2213987142709148
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 2,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7211689844974989,
+   "rates": [
+    0.31206203403093447,
+    1.2213987142709148
+   ],
+   "n_points": 12170,
+   "n_outliers": 1132
+  },
+  {
+   "seed": 2,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7673398247887213,
+   "rates": [
+    0.31206203403093447,
+    1.2213987142709148
+   ],
+   "n_points": 14702,
+   "n_outliers": 996
+  },
+  {
+   "seed": 3,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.48756170413932776,
+   "rates": [
+    0.15749186427687817,
+    1.0388469666185325
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.4956548500311887,
+   "rates": [
+    0.15749186427687817,
+    1.0388469666185325
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6016451885480536,
+   "rates": [
+    0.15749186427687817,
+    1.0388469666185325
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.64979340302568,
+   "rates": [
+    0.15749186427687817,
+    1.0388469666185325
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7173895453959189,
+   "rates": [
+    0.15749186427687817,
+    1.0388469666185325
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7920138132134885,
+   "rates": [
+    0.15749186427687817,
+    1.0388469666185325
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.48756170413932776,
+   "rates": [
+    0.2084344888379698,
+    1.095592081649146
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.4956548500311887,
+   "rates": [
+    0.2084344888379698,
+    1.095592081649146
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6047579335610078,
+   "rates": [
+    0.2084344888379698,
+    1.095592081649146
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.64979340302568,
+   "rates": [
+    0.2084344888379698,
+    1.095592081649146
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7173895453959189,
+   "rates": [
+    0.2084344888379698,
+    1.095592081649146
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7886826342805179,
+   "rates": [
+    0.2084344888379698,
+    1.095592081649146
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.48756170413932776,
+   "rates": [
+    0.31124470379907654,
+    1.201305020596722
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.4956548500311887,
+   "rates": [
+    0.31124470379907654,
+    1.201305020596722
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6132398744327384,
+   "rates": [
+    0.31124470379907654,
+    1.201305020596722
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.64979340302568,
+   "rates": [
+    0.31124470379907654,
+    1.201305020596722
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 3,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7173895453959189,
+   "rates": [
+    0.31124470379907654,
+    1.201305020596722
+   ],
+   "n_points": 11722,
+   "n_outliers": 1053
+  },
+  {
+   "seed": 3,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7791279187740962,
+   "rates": [
+    0.31124470379907654,
+    1.201305020596722
+   ],
+   "n_points": 14532,
+   "n_outliers": 982
+  },
+  {
+   "seed": 4,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.4957375230386597,
+   "rates": [
+    0.14947459107771735,
+    1.039499608668687
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.4985601045449768,
+   "rates": [
+    0.14947459107771735,
+    1.039499608668687
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.580566311432221,
+   "rates": [
+    0.14947459107771735,
+    1.039499608668687
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6468310151023451,
+   "rates": [
+    0.14947459107771735,
+    1.039499608668687
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6963406030555525,
+   "rates": [
+    0.14947459107771735,
+    1.039499608668687
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7742575628007823,
+   "rates": [
+    0.14947459107771735,
+    1.039499608668687
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.4957375230386597,
+   "rates": [
+    0.2050142044418588,
+    1.092530481200872
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.4985601045449768,
+   "rates": [
+    0.2050142044418588,
+    1.092530481200872
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.5829973926980254,
+   "rates": [
+    0.2050142044418588,
+    1.092530481200872
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6468310151023451,
+   "rates": [
+    0.2050142044418588,
+    1.092530481200872
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6963406030555525,
+   "rates": [
+    0.2050142044418588,
+    1.092530481200872
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.771163464129796,
+   "rates": [
+    0.2050142044418588,
+    1.092530481200872
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.4957375230386597,
+   "rates": [
+    0.31121108290266786,
+    1.2020933125754905
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.4985601045449768,
+   "rates": [
+    0.31121108290266786,
+    1.2020933125754905
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.5896826177116109,
+   "rates": [
+    0.31121108290266786,
+    1.2020933125754905
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6468310151023451,
+   "rates": [
+    0.31121108290266786,
+    1.2020933125754905
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 4,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6963406030555525,
+   "rates": [
+    0.31121108290266786,
+    1.2020933125754905
+   ],
+   "n_points": 12384,
+   "n_outliers": 1166
+  },
+  {
+   "seed": 4,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7635187098936598,
+   "rates": [
+    0.31121108290266786,
+    1.2020933125754905
+   ],
+   "n_points": 14661,
+   "n_outliers": 1059
+  },
+  {
+   "seed": 5,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5055325802980339,
+   "rates": [
+    0.15264258820357568,
+    1.0330695576004305
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5027247269237766,
+   "rates": [
+    0.15264258820357568,
+    1.0330695576004305
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.5894442337400121,
+   "rates": [
+    0.15264258820357568,
+    1.0330695576004305
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6520867228065457,
+   "rates": [
+    0.15264258820357568,
+    1.0330695576004305
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7127171603852863,
+   "rates": [
+    0.15264258820357568,
+    1.0330695576004305
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7763054734801293,
+   "rates": [
+    0.15264258820357568,
+    1.0330695576004305
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5055325802980339,
+   "rates": [
+    0.198152100376633,
+    1.0885593664142104
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5027247269237766,
+   "rates": [
+    0.198152100376633,
+    1.0885593664142104
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.5920240100204401,
+   "rates": [
+    0.198152100376633,
+    1.0885593664142104
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6520867228065457,
+   "rates": [
+    0.198152100376633,
+    1.0885593664142104
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7127171603852863,
+   "rates": [
+    0.198152100376633,
+    1.0885593664142104
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7748204279724548,
+   "rates": [
+    0.198152100376633,
+    1.0885593664142104
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5055325802980339,
+   "rates": [
+    0.3089036258685863,
+    1.2001284939867232
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5027247269237766,
+   "rates": [
+    0.3089036258685863,
+    1.2001284939867232
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.5991615889594883,
+   "rates": [
+    0.3089036258685863,
+    1.2001284939867232
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6520867228065457,
+   "rates": [
+    0.3089036258685863,
+    1.2001284939867232
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 5,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7127171603852863,
+   "rates": [
+    0.3089036258685863,
+    1.2001284939867232
+   ],
+   "n_points": 11908,
+   "n_outliers": 1064
+  },
+  {
+   "seed": 5,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7680787711419065,
+   "rates": [
+    0.3089036258685863,
+    1.2001284939867232
+   ],
+   "n_points": 14567,
+   "n_outliers": 1028
+  },
+  {
+   "seed": 6,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5172322337208287,
+   "rates": [
+    0.15101912566620207,
+    1.0547713510675358
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.49360405557040293,
+   "rates": [
+    0.15101912566620207,
+    1.0547713510675358
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.5914767532409207,
+   "rates": [
+    0.15101912566620207,
+    1.0547713510675358
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6503993777648617,
+   "rates": [
+    0.15101912566620207,
+    1.0547713510675358
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7136307210227915,
+   "rates": [
+    0.15101912566620207,
+    1.0547713510675358
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7736375486386635,
+   "rates": [
+    0.15101912566620207,
+    1.0547713510675358
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5172322337208287,
+   "rates": [
+    0.20580165776531417,
+    1.1090206573401928
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.49360405557040293,
+   "rates": [
+    0.20580165776531417,
+    1.1090206573401928
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.5941106289661507,
+   "rates": [
+    0.20580165776531417,
+    1.1090206573401928
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6503993777648617,
+   "rates": [
+    0.20580165776531417,
+    1.1090206573401928
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7136307210227915,
+   "rates": [
+    0.20580165776531417,
+    1.1090206573401928
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7719504578033145,
+   "rates": [
+    0.20580165776531417,
+    1.1090206573401928
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5172322337208287,
+   "rates": [
+    0.31548545547213624,
+    1.2251621087886049
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.49360405557040293,
+   "rates": [
+    0.31548545547213624,
+    1.2251621087886049
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6046954055567842,
+   "rates": [
+    0.31548545547213624,
+    1.2251621087886049
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6503993777648617,
+   "rates": [
+    0.31548545547213624,
+    1.2251621087886049
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 6,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7136307210227915,
+   "rates": [
+    0.31548545547213624,
+    1.2251621087886049
+   ],
+   "n_points": 11917,
+   "n_outliers": 1090
+  },
+  {
+   "seed": 6,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7653200982981055,
+   "rates": [
+    0.31548545547213624,
+    1.2251621087886049
+   ],
+   "n_points": 14603,
+   "n_outliers": 967
+  },
+  {
+   "seed": 7,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5050314002093561,
+   "rates": [
+    0.14505008141866269,
+    1.0593436517098276
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5057756448646136,
+   "rates": [
+    0.14505008141866269,
+    1.0593436517098276
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6115220930599136,
+   "rates": [
+    0.14505008141866269,
+    1.0593436517098276
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6649571121677225,
+   "rates": [
+    0.14505008141866269,
+    1.0593436517098276
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6834401855124754,
+   "rates": [
+    0.14505008141866269,
+    1.0593436517098276
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7800686700397838,
+   "rates": [
+    0.14505008141866269,
+    1.0593436517098276
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5050314002093561,
+   "rates": [
+    0.1996717169318178,
+    1.1109387586915958
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5057756448646136,
+   "rates": [
+    0.1996717169318178,
+    1.1109387586915958
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6131323952623997,
+   "rates": [
+    0.1996717169318178,
+    1.1109387586915958
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6649571121677225,
+   "rates": [
+    0.1996717169318178,
+    1.1109387586915958
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6834401855124754,
+   "rates": [
+    0.1996717169318178,
+    1.1109387586915958
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7791570592277687,
+   "rates": [
+    0.1996717169318178,
+    1.1109387586915958
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5050314002093561,
+   "rates": [
+    0.31118758036784444,
+    1.2296184016915759
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5057756448646136,
+   "rates": [
+    0.31118758036784444,
+    1.2296184016915759
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6188172292926218,
+   "rates": [
+    0.31118758036784444,
+    1.2296184016915759
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6649571121677225,
+   "rates": [
+    0.31118758036784444,
+    1.2296184016915759
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 7,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6834401855124754,
+   "rates": [
+    0.31118758036784444,
+    1.2296184016915759
+   ],
+   "n_points": 12303,
+   "n_outliers": 1111
+  },
+  {
+   "seed": 7,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7743863452050663,
+   "rates": [
+    0.31118758036784444,
+    1.2296184016915759
+   ],
+   "n_points": 14569,
+   "n_outliers": 1052
+  },
+  {
+   "seed": 8,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.49052774039591207,
+   "rates": [
+    0.15138108199467074,
+    1.0617919352211538
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.0,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5003714912818835,
+   "rates": [
+    0.15138108199467074,
+    1.0617919352211538
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6051491612729974,
+   "rates": [
+    0.15138108199467074,
+    1.0617919352211538
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.0,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.653491080801058,
+   "rates": [
+    0.15138108199467074,
+    1.0617919352211538
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6944900655784729,
+   "rates": [
+    0.15138108199467074,
+    1.0617919352211538
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.0,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.776648109143457,
+   "rates": [
+    0.15138108199467074,
+    1.0617919352211538
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.49052774039591207,
+   "rates": [
+    0.2042233020145911,
+    1.1200783401056902
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.1,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5003714912818835,
+   "rates": [
+    0.2042233020145911,
+    1.1200783401056902
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6076219716874327,
+   "rates": [
+    0.2042233020145911,
+    1.1200783401056902
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.1,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.653491080801058,
+   "rates": [
+    0.2042233020145911,
+    1.1200783401056902
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6944900655784729,
+   "rates": [
+    0.2042233020145911,
+    1.1200783401056902
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.1,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7737770751253072,
+   "rates": [
+    0.2042233020145911,
+    1.1200783401056902
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.49052774039591207,
+   "rates": [
+    0.3228526006133616,
+    1.2287408707246215
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.3,
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5003714912818835,
+   "rates": [
+    0.3228526006133616,
+    1.2287408707246215
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6141588393617314,
+   "rates": [
+    0.3228526006133616,
+    1.2287408707246215
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.3,
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.653491080801058,
+   "rates": [
+    0.3228526006133616,
+    1.2287408707246215
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  },
+  {
+   "seed": 8,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.6944900655784729,
+   "rates": [
+    0.3228526006133616,
+    1.2287408707246215
+   ],
+   "n_points": 12593,
+   "n_outliers": 1145
+  },
+  {
+   "seed": 8,
+   "beta": 0.3,
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7656727144765721,
+   "rates": [
+    0.3228526006133616,
+    1.2287408707246215
+   ],
+   "n_points": 14980,
+   "n_outliers": 1008
+  }
+ ],
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "betas": [
+  0.0,
+  0.1,
+  0.3
+ ],
+ "primary": {
+  "n": 8,
+  "mean": -0.00957834051015824,
+  "sd": 0.002369487462061984,
+  "ci95": [
+   -0.011559281601981346,
+   -0.007597399418335133
+  ],
+  "half_width": 0.001980941091823106
+ },
+ "verdict": "supported: small real drop, CI inside (-0.02, 0)",
+ "results_sha256": "e812f7e625cf7663effc83cf6f3e8aaba286c587030eaf4492d9861a8fc839e0",
+ "data_sha256": "71a5333d57cb356e74eeab425feeb12651a322a92d151b54ae7cb921d1d23866"
+}

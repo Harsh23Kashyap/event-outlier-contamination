@@ -1,0 +1,25 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- env PYTHONPATH=../../toolkit python3 ./scripts/receipt_run.py ./results/receipts/receipt-extension-amend1.json.gz 3600 -- env PYTHONPATH=../../toolkit ./environment/.venv/bin/python ./scripts/run_extension_amend1.py",
+ "started": "2026-12-05T20:56:27+0530",
+ "finished": "2026-12-05T20:56:39+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension-amend1/extension-results.json",
+  "results/extension-amend1/progress.jsonl",
+  "results/receipts/receipt-extension-amend1.json.gz",
+  "results/receipts/extension-amend1.log"
+ ],
+ "receipts": 2,
+ "failed_attempts": [
+  {
+   "amendment": "AMENDMENT-1.md",
+   "started": "2026-12-05T20:53:51+0530",
+   "finished": "2026-12-05T20:56:04+0530",
+   "exit_code": 1,
+   "receipt": "results/receipts/receipt-extension-attempt1.json.gz",
+   "log": "results/receipts/extension-attempt1.log",
+   "error": "FileNotFoundError: results/extension/progress.jsonl (directory not created before first progress write)"
+  }
+ ]
+}

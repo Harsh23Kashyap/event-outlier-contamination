@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "./src/run_extension.py", line 85, in <module>
+    main()
+  File "./src/run_extension.py", line 77, in main
+    integrity.append_progress(progress, row)
+  File "../../toolkit/prt/integrity.py", line 110, in append_progress
+    with open(path, "a") as f:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './results/extension/progress.jsonl'
+returncode=1 timed_out=False seconds=2.235

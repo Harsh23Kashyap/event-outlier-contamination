@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Event outliers and contaminated training data</title>
+  <meta name="description" content="Does the omission and commission scoring from Event Outlier Detection in Continuous Time hold up when the training sequences already contain outliers? A replication and one extension on the Poisson setting.">
+  <script type="module" crossorigin src="/event-outlier-contamination/assets/main-DGAUjSXy.js"></script>
+  <link rel="stylesheet" crossorigin href="/event-outlier-contamination/assets/main-CJvCH8Pq.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">An independent study of one ICML 2021 paper</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. Check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app">
+      <section class="first" aria-labelledby="q">
+        <div class="first-text">
+          <h1 id="q">Do the paper's outlier scores still work when the training data hold outliers?</h1>
+          <p class="lede">Event Outlier Detection in Continuous Time (Liu and Hauskrecht) scores two kinds of outlier in an event stream: an event that should not have arrived (commission) and an event that should have arrived but is missing (omission). Its scores assume clean training data (Assumption 3.1). We broke that assumption on the paper's Poisson setting.</p>
+          <h2 class="finding-head">Finding, Poisson setting, training contaminated at beta 0.3</h2>
+          <p class="finding">Over 8 of 8 replicates, the fitted context Poisson detector lost a mean of <span class="num">0.0096</span> omission AUROC, 95% CI <span class="num">0.0116</span> to <span class="num">0.0076</span> lower. Its commission AUROC did not move (change exactly <span class="num">0</span> in 8 of 8).</p>
+          <h2 class="finding-head">Control, same replicates trained on clean data</h2>
+          <p>Clean-trained mean AUROC, commission / omission: fitted model <span class="num">.706</span> / <span class="num">.782</span>, LEN <span class="num">.600</span> / <span class="num">.654</span>, RND <span class="num">.502</span> / <span class="num">.501</span>. The drop is small next to a clean omission AUROC of <span class="num">.782</span>.</p>
+          <p><a class="action" href="#bench">Open the replicate bench</a></p>
+        </div>
+        <figure class="saved" aria-labelledby="saved-cap">
+          <figcaption id="saved-cap">Saved example: replicate <span id="saved-seed" class="num"></span>, fitted model, omission AUROC</figcaption>
+          <div id="saved-strip" class="strip"></div>
+          <dl id="saved-list" class="pair-list"><dt>&nbsp;</dt><dd></dd><dt>&nbsp;</dt><dd></dd><dt>&nbsp;</dt><dd></dd></dl>
+        </figure>
+      </section>
+
+      <section aria-labelledby="paper">
+        <h2 id="paper">The paper: what it set out to do and how</h2>
+        <p>The paper treats a stream of timed events, such as clinical orders or alarms, and asks which events are out of place. It models the normal stream with a point process (an LSTM-based continuous-time model it calls CPPOD) and turns the model's event rate into two scores. A commission score is high when an event arrives where the modelled rate is low. An omission score is high over a long empty interval where the modelled rate says events should have come. It derives false discovery bounds for both scores under assumptions that include clean training data.</p>
+        <h3>The paper's reported result, Poisson rows of Table 1</h3>
+        <p>Table 1 reports AUROC, commission / omission: CPPOD <span class="num">.711</span> / <span class="num">.778</span>, LEN (interval length) <span class="num">.601</span> / <span class="num">.650</span>, RND <span class="num">.500</span> / <span class="num">.503</span>.</p>
+      </section>
+
+      <section aria-labelledby="repro">
+        <h2 id="repro">What we reproduced, Poisson setting, clean training data</h2>
+        <p>We used the authors' MIT-licensed simulators and scoring code unmodified. In place of the LSTM we fitted the correctly specified 2-state context Poisson model and applied the paper's scoring rules to it. On 8 new replicates the clean-trained means were fitted model <span class="num">.706</span> / <span class="num">.782</span>, LEN <span class="num">.600</span> / <span class="num">.654</span> and RND <span class="num">.502</span> / <span class="num">.501</span>, against the reported <span class="num">.711</span> / <span class="num">.778</span>, <span class="num">.601</span> / <span class="num">.650</span> and <span class="num">.500</span> / <span class="num">.503</span>. The ordering model above LEN above RND holds. CPPOD and PPOD themselves were not trained.</p>
+      </section>
+
+      <section aria-labelledby="ext">
+        <h2 id="ext">Our extension: commission outliers added to the training data, Poisson setting</h2>
+        <p>We injected commission outliers into the training sequences at beta times the empirical event rate, kept every test sequence fixed, and compared each detector with itself trained on the clean copy of the same replicate. The protocol was sealed before any evaluation replicate was simulated.</p>
+        <div class="stack-grid results">
+          <div class="card">
+            <h3>Beta 0.3, fitted model, omission</h3>
+            <p>Mean change <span class="num">-0.0096</span> over 8 replicates, 95% CI <span class="num">0.0116</span> to <span class="num">0.0076</span> lower. CI half-width <span class="num">0.00198</span>, just under the sealed floor of <span class="num">0.002</span>, so the sealed rule reads supported.</p>
+          </div>
+          <div class="card">
+            <h3>Beta 0.1, fitted model, omission</h3>
+            <p>Mean change <span class="num">-0.0023</span>, 95% CI <span class="num">-0.0031</span> to <span class="num">-0.0016</span>, n = <span class="num">8</span>.</p>
+          </div>
+          <div class="card">
+            <h3>Both betas, fitted model, commission</h3>
+            <p>Change exactly <span class="num">0</span> in 8 of 8 replicates. The fitted state rates kept their order in every replicate, so the commission ranking could not change.</p>
+          </div>
+          <div class="card">
+            <h3>Both betas, LEN baseline</h3>
+            <p>Commission AUROC rose by <span class="num">0.0024</span> at beta 0.1 and <span class="num">0.0099</span> at beta 0.3. Omission change exactly <span class="num">0</span>, because LEN scores omission by raw interval length.</p>
+          </div>
+        </div>
+        <figure class="chart-fig" aria-labelledby="chart-cap">
+          <figcaption id="chart-cap"><span class="fig-title">Omission AUROC per replicate, fitted model, clean training against beta 0.3</span> <span class="legend"><span class="key key-clean" aria-hidden="true"></span>clean <span class="key key-cont" aria-hidden="true"></span>beta 0.3</span></figcaption>
+          <div class="scroll-region" tabindex="0" role="region" aria-label="Paired-tick chart, scrolls sideways on narrow screens"><div id="chart" class="chart-inner"></div></div>
+          <p class="note">Each row is one replicate. Drawn from the validated result rows behind the finding above.</p>
+        </figure>
+      </section>
+
+      <section id="bench" aria-labelledby="bench-h" tabindex="-1">
+        <h2 id="bench-h">Replicate bench, Poisson setting</h2>
+        <p>Pick a replicate and a contamination level to see every reading behind it, compare it with a second replicate, and export the card. The bundled checker (tools/check_export.py) accepts a card only if every reading matches this page's data.</p>
+        <div class="bench">
+          <fieldset class="controls">
+            <legend>Replicate</legend>
+            <div id="seed-chips" class="chips chips-seed"></div>
+          </fieldset>
+          <fieldset class="controls">
+            <legend>Training contamination</legend>
+            <div id="beta-chips" class="chips chips-beta"></div>
+          </fieldset>
+          <div class="controls">
+            <label for="compare">Compare with replicate</label>
+            <select id="compare"><option value="0">None</option></select>
+          </div>
+          <div class="controls play-row">
+            <button id="play" type="button">Play replicates in order</button>
+            <button id="pause" type="button">Pause</button>
+            <span id="playstate" class="muted">paused</span>
+          </div>
+        </div>
+        <div class="bench-out">
+          <div class="scroll-region" tabindex="0" role="region" aria-label="Readings for the selected replicate">
+            <table id="readings">
+              <caption id="readings-cap"></caption>
+              <thead><tr><th scope="col">Method</th><th scope="col">Outlier kind</th><th scope="col">Clean</th><th scope="col">Contaminated</th><th scope="col">Change</th></tr></thead>
+              <tbody><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr></tbody>
+            </table>
+          </div>
+          <div class="side">
+            <h3 id="rates-h">Fitted state rates, selected replicate</h3>
+            <dl id="rates" class="pair-list"><dt>&nbsp;</dt><dd></dd><dt>&nbsp;</dt><dd></dd><dt>&nbsp;</dt><dd></dd></dl>
+            <h3>Comparison, fitted model omission change</h3>
+            <p id="result" class="compare-out">&nbsp;</p>
+            <button id="export" type="button">Export this replicate card</button>
+            <p class="muted" id="export-note">The card holds the readings, the data hash and claim ids C1, C3, C5 and C6.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="more">
+        <h2 id="more">Methods, limits and evidence</h2>
+        <details>
+          <summary>Methods</summary>
+          <p>Data: the upstream Poisson simulator with the paper's settings, 20 training and 20 test sequences per replicate. Replicates with seeds 1 to 8 form the cohort; the baseline and development seeds were used before the seal and are excluded. Methods: the fitted context Poisson model (K = 2) with the paper's commission and omission scores, LEN, and RND as a floor. Analysis: a one-sample t interval on the 8 paired changes, with a precision floor of <span class="num">0.002</span> on the CI half-width.</p>
+          <p>An independent validator, written apart from the runner, passed 18 of 18 checks on the raw outputs and rejected 6 of 6 planted corruptions. A clean rerun matched 144 of 144 AUROC values bitwise, 0 differences at the 1e-9 tolerance.</p>
+        </details>
+        <details>
+          <summary>Limits</summary>
+          <ul>
+            <li>The detector tested is the fitted 2-state context Poisson model, not CPPOD or PPOD. How the paper's LSTM detectors behave under contamination is unrun.</li>
+            <li>Only the Poisson setting and only commission contamination were tested. The Gamma data and the clinical data were not used.</li>
+            <li>The CI half-width of <span class="num">0.00198</span> sits close to the <span class="num">0.002</span> floor; a noisier cohort would have read inconclusive.</li>
+            <li>The first run exited with code 1 after 2.2 seconds because the runner wrote progress before creating its output folder. A recorded amendment pointed the unmodified runner at a new folder.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Siqi Liu and Milos Hauskrecht, Event Outlier Detection in Continuous Time, ICML 2021, PMLR volume 139. <a href="http://proceedings.mlr.press/v139/liu21g/liu21g.pdf">Paper PDF</a>.</li>
+            <li>Code: <a href="https://github.com/siqil/CPPOD">github.com/siqil/CPPOD</a> at commit f97bea5, MIT license, used unmodified.</li>
+            <li>All data on this page are simulated event sequences. No model-generated or scraped text is shown, so nothing needed redaction.</li>
+            <li>Design review used the unslop sign list by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Event Outlier Detection in Continuous Time; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/event-outlier-contamination">Source and supplied research evidence</a></p></body>
+</html>

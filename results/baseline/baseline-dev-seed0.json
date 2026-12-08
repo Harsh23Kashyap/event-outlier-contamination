@@ -1,0 +1,74 @@
+{
+ "slice": "development, seed 0",
+ "fitted_rates": [
+  0.15425596525419505,
+  1.0499584951671714
+ ],
+ "rows": [
+  {
+   "method": "rand",
+   "outlier": "commiss",
+   "auroc": 0.5003,
+   "boot_sd": 0.0091,
+   "n_points": 12048,
+   "n_outliers": 1109
+  },
+  {
+   "method": "rand",
+   "outlier": "omiss",
+   "auroc": 0.5034,
+   "boot_sd": 0.0078,
+   "n_points": 14319,
+   "n_outliers": 1005
+  },
+  {
+   "method": "len",
+   "outlier": "commiss",
+   "auroc": 0.6012,
+   "boot_sd": 0.0071,
+   "n_points": 12048,
+   "n_outliers": 1109
+  },
+  {
+   "method": "len",
+   "outlier": "omiss",
+   "auroc": 0.6496,
+   "boot_sd": 0.0089,
+   "n_points": 14319,
+   "n_outliers": 1005
+  },
+  {
+   "method": "model",
+   "outlier": "commiss",
+   "auroc": 0.7132,
+   "boot_sd": 0.0125,
+   "n_points": 12048,
+   "n_outliers": 1109
+  },
+  {
+   "method": "model",
+   "outlier": "omiss",
+   "auroc": 0.7776,
+   "boot_sd": 0.0069,
+   "n_points": 14319,
+   "n_outliers": 1005
+  },
+  {
+   "method": "true",
+   "outlier": "commiss",
+   "auroc": 0.7132,
+   "boot_sd": 0.0125,
+   "n_points": 12048,
+   "n_outliers": 1109
+  },
+  {
+   "method": "true",
+   "outlier": "omiss",
+   "auroc": 0.7783,
+   "boot_sd": 0.0069,
+   "n_points": 14319,
+   "n_outliers": 1005
+  }
+ ],
+ "seconds": 6.4
+}

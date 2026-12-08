@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["event-outliers-bench"],
+  "steps": [
+    {"name": "pick replicate 5", "actions": [{"click": "[data-seed='5']"}], "expect": [{"text": ["#readings-cap", "Replicate 5"]}]},
+    {"name": "switch to beta 0.1", "actions": [{"click": "[data-beta='0.1']"}], "expect": [{"text": ["#readings-cap", "beta 0.1"]}]},
+    {"name": "compare with replicate 2", "actions": [{"select": ["#compare", "2"]}], "expect": [{"text": ["#result", "replicate 2"]}]},
+    {"name": "open limits", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-seed='3']"}, {"select": ["#compare", "6"]}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

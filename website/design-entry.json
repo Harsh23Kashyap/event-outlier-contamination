@@ -1,0 +1,9 @@
+{
+ "slug": "event-outlier-contamination",
+ "institution": "University of Pittsburgh",
+ "area": "event outlier detection in continuous time",
+ "accent": "#27482E",
+ "type_pairing": "Avenir Next headings and labels / Palatino text / Menlo figures",
+ "archetype": "monitor strip first screen: question and finding beside one saved replicate's clean and contaminated readings, then the paper half, our half with a paired-tick replicate chart, then a replicate bench with seed picker, compare picker and export, then closed disclosures",
+ "signature": "paired-tick replicate strip: each of 8 replicates drawn as a clean tick and a contaminated tick on one omission AUROC axis, like marks on a monitor tape"
+}

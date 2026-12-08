@@ -1,0 +1,38 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from uv.lock, Python 3.12.13), no new build; python -B with PYTHONDONTWRITEBYTECODE=1; package __pycache__ folders removed first; runner keeps data in memory and reads no data cache; fresh output directory results/rerun-clean/",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=../../toolkit python3 -B ./scripts/receipt_run.py ./results/receipts/receipt-rerun-clean.json.gz 3600 -- env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=../../toolkit ./environment/.venv/bin/python -B ./scripts/run_rerun_clean.py"
+ ],
+ "original": "results/extension-amend1/",
+ "rerun": "results/rerun-clean/",
+ "methods_rerun": [
+  "rand",
+  "len",
+  "model"
+ ],
+ "controls_rerun": "beta 0 (clean-trained) rows for every method and seed",
+ "compared": [
+  "rows[*].auroc",
+  "rows[*].rates",
+  "rows[*].n_points",
+  "rows[*].n_outliers",
+  "rows[*] keys (seed, beta, method, outlier)",
+  "summary (primary, verdict, mechanism_check, secondary)",
+  "seeds",
+  "betas",
+  "progress.jsonl (all 144 lines)"
+ ],
+ "excluded_fields": [
+  "seconds"
+ ],
+ "tolerances": {
+  "numeric": "absolute 1e-9 (PROTOCOL.md Rerun tolerance)",
+  "strings and integers": "exact"
+ },
+ "exact_bitwise_auroc_matches": "144 of 144",
+ "matched": true,
+ "differences": [],
+ "receipt": "results/receipts/receipt-rerun-clean.json.gz",
+ "log": "results/receipts/rerun-clean.log"
+}

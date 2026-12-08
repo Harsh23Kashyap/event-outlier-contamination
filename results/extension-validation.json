@@ -1,0 +1,170 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension-amend1/extension-results.json": "e812f7e625cf7663effc83cf6f3e8aaba286c587030eaf4492d9861a8fc839e0",
+  "results/extension-amend1/progress.jsonl": "8035bda644298679d9bef8b5429c486fbe3d8ccf935d49ff413d946bbfd34055",
+  "PROTOCOL.md": "e0143b423bd8c3196dd067f42c97ed2dbbd1d897c43c72b7d4d291520a2e4c82",
+  "results/freeze.json": "85f233bb7106256845dcaec6e7a485f3b8bd0d184cac268c0d4bb8310fc0b78d"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count",
+   "ok": true,
+   "detail": "144 of 144 (8 seeds x 3 betas x 3 methods x 2 types)"
+  },
+  {
+   "name": "grid order and membership",
+   "ok": true,
+   "detail": "rows follow seed, beta, method, type order with no gaps or extras"
+  },
+  {
+   "name": "cohort split",
+   "ok": true,
+   "detail": "seeds 1 to 8 only; seed 0 and 1000 to 1004 absent"
+  },
+  {
+   "name": "progress.jsonl equals rows",
+   "ok": true,
+   "detail": "144 progress lines"
+  },
+  {
+   "name": "auroc range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "test counts shared within seed and type",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "outlier fraction near alpha 0.1",
+   "ok": true,
+   "detail": "range 0.0662 to 0.0942"
+  },
+  {
+   "name": "commission and omission test sets differ",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fitted rates shared across methods within seed and beta",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rand independent of training",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint recomputed",
+   "ok": true,
+   "detail": "mean -0.009578, CI (-0.011559, -0.007597), half-width 0.001981"
+  },
+  {
+   "name": "verdict recomputed",
+   "ok": true,
+   "detail": "recomputed supported; reported 'supported: small real drop, CI inside (-0.02, 0)'"
+  },
+  {
+   "name": "secondary measures recomputed",
+   "ok": true,
+   "detail": "8 of 8"
+  },
+  {
+   "name": "mechanism check recomputed",
+   "ok": true,
+   "detail": "{\"fitted_rate_order_kept\": true, \"model_commission_delta_all_zero\": true}"
+  },
+  {
+   "name": "len omission change exactly 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "paper ordering on clean training (model > len > rand)",
+   "ok": true,
+   "detail": "{\"rand\": {\"commiss\": 0.5017, \"omiss\": 0.501}, \"len\": {\"commiss\": 0.5998, \"omiss\": 0.6543}, \"model\": {\"commiss\": 0.7058, \"omiss\": 0.7816}}"
+  },
+  {
+   "name": "sealed file hashes",
+   "ok": true,
+   "detail": "6 of 6 match freeze.json"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two rows",
+   "rejected": true,
+   "failed_checks": [
+    "grid order and membership"
+   ]
+  },
+  {
+   "name": "score change on one primary row",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed",
+    "secondary measures recomputed"
+   ]
+  },
+  {
+   "name": "membership change: seed 8 replaced by development seed 1003",
+   "rejected": true,
+   "failed_checks": [
+    "grid order and membership",
+    "cohort split"
+   ]
+  },
+  {
+   "name": "label flip: omission row relabelled commission",
+   "rejected": true,
+   "failed_checks": [
+    "grid order and membership"
+   ]
+  },
+  {
+   "name": "label flip: commission and omission values swapped on one pair",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed",
+    "verdict recomputed",
+    "secondary measures recomputed",
+    "mechanism check recomputed"
+   ]
+  },
+  {
+   "name": "progress.jsonl differs from final rows",
+   "rejected": true,
+   "failed_checks": [
+    "progress.jsonl equals rows"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.00957834051015824,
+  "primary_ci95": [
+   -0.011559281601981346,
+   -0.007597399418335133
+  ],
+  "primary_half_width": 0.001980941091823106,
+  "verdict": "supported",
+  "clean_means": {
+   "rand": {
+    "commiss": 0.5017443748782608,
+    "omiss": 0.5010112839996357
+   },
+   "len": {
+    "commiss": 0.5998198823280001,
+    "omiss": 0.6543217436998336
+   },
+   "model": {
+    "commiss": 0.7058487405456727,
+    "omiss": 0.781581559294612
+   }
+  }
+ },
+ "not_checked": "AUROC from per-point scores: the runner saved AUROC values only, so the Mann-Whitney step is not recomputed here."
+}
