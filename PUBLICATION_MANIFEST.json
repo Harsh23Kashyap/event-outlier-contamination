@@ -14,7 +14,7 @@
   "MANIFEST.sha256": "fdd44be03dca9bbd9d79b0b2bdda24a53d8526dfcda398ba0c006d40d0613427",
   "PROTOCOL.md": "8ceefad5e75259e0618d164e2d233dfc3871a7b6d89925f87f3e7cda07003756",
   "PUBLICATION_SCOPE.md": "fee0d7e490f450c6cace4e0cd5d7fa0c918f8dcfd93837d3e91e6e54a426c973",
-  "README.md": "56b40f7fc96822721dd5e4911fc005cc6bb1f61d4fba511b347b827316bcfcfc",
+  "README.md": "8d50dcbb26821d72154aa74b7720e11a07c6df37af6e0f288ae54cc889929b1e",
   "READ_COVERAGE.json": "66e65eafac291ae4afd6e6d33e2de3547182e9fc4b404715921d39fb6728752a",
   "SELECTION.md": "df35d42b0f2d5f38b6aeb06447cae346ef5910288265ef05e7892fc8b54cc137",
   "SOURCES.md": "bd1bb97d3d609053e0bbe6d4e115d72397b475ecf415cc906a0c3faa7b84f41b",
@@ -94,5 +94,5 @@
   "website/src/site.css": "171d85b3b95c2ef229b89da4835d56d7bc20c490ef497ab0045d0490e8c08bba",
   "website/tools/check_export.py": "19de64f9c400d78db3ba58689d0517fc6eee8bada27ef787fe122c50da6fb7d6",
   "website/tsconfig.json": "24d472718df07f65d8cbebe7ea2462276ec309992bf73570b922a7dbab8576d9",
-  "website/vite.config.ts": "407b68b9750ce3756c8faa6354f09863f1df544f55a2cf5a1815e2e16163bbbb"
+  "website/vite.config.ts": "1b9b45f1d4f34b01959aae1a3e6251ccc27cda4a31690a8ec45362c7630859c9"
 }

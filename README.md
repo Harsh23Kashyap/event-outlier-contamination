@@ -61,7 +61,7 @@ actual local execution (baseline, extension), locally frozen (PROTOCOL.md and it
 
 Our code: MIT (LICENSE). The CPPOD simulators, injectors and scoring functions are used unmodified from the upstream repository under its MIT license; see THIRD_PARTY_NOTICES.md and DATA_AND_LICENSES.md. All data are simulated.
 
-Built by Harsh Kashyap with AI assistance (Claude Code); he reviewed the results. Not affiliated with or endorsed by the paper's authors or the University of Pittsburgh.
+Harsh Kashyap reviewed the results. Not affiliated with or endorsed by the paper's authors or the University of Pittsburgh.
 
 ## Running the scripts from this repository
 
